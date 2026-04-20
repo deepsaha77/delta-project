@@ -1,4 +1,4 @@
-#My Wnderlust
+# My Wnderlust
 
 Delta Listings is a full-stack web application inspired by Airbnb that allows users to explore, create, and manage property listings. The platform provides a seamless experience for browsing accommodations, viewing detailed listing information, and performing CRUD operations.
 
